@@ -557,7 +557,7 @@ function apply(c){
   for(i=0;i<els.length;i++){var v=s[els[i].getAttribute('data-i18n')];if(v!==undefined)els[i].textContent=v;}
   document.documentElement.lang=c==='zh'?'zh-Hans':c==='pt'?'pt-BR':c;
   var p=location.pathname.replace(/\/index\.html$/,'/');
-  var t=document.body.getAttribute('data-root')===''?'Room Echo: RT60 Meter':(p.indexOf('/privacy')>-1?s.p_title:s.s_title)+' – Room Echo';
+  var t=document.body.getAttribute('data-root')===''?'Room Echo: RT60 Meter':(p.indexOf('/privacy')>-1?s.p_title:s.s_title)+' – Room Echo: RT60 Meter';
   document.title=t;
   var sel=document.getElementById('lang');if(sel)sel.value=c;
   var links=document.querySelectorAll('a[data-link]');
